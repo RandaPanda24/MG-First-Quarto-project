@@ -1,6 +1,6 @@
 ---
-title: "My Quarto"
-author: "Miranda"
+title: "Mangrove Wildlife in the USVI"
+author: "Miranda Goad"
 date: today
 format:
   html:
@@ -30,91 +30,89 @@ bibliography: references.bib
 
 [website link text](https://quarto.org/docs/output-formats/html-themes.html)
 
-# Tabset
+# Fauna Observed 
 
-:::: panel-tabset
-## First Tab
+:::::: panel-tabset
+## St. Thomas
 
-## Second Tab
+![TMMP Locations St. Thomas](../visuals/STT_Layout.jpg "TMMP Locations St. Thomas")
 
 ::: panel-tabset
-### First Child
+### Perseverance Bay
 
 Testing 1
 
-### Second Child
+### Brewers Bay
+
+Testing 2
+
+### Magen's Bay
+
+
+### Mandahl Bay
+
+### STEER Fringe 
+
+
+### STEER Basin 
+
+### Compass Point
+
+### Vessup Bay
+
+
+:::
+
+## St. John
+
+::: panel-tabset
+### Turner Bay
+
+Testing 1
+
+### Francis Bay
+
+Testing 2
+
+### Mary Creek
+
+Testing 2
+
+### Princess Bay
+
+Testing 2
+
+### Water Creek
+
+Testing 2
+
+### Lameshur Bay
+
+Testing 2
+
+### Reef Bay
+
+Testing 2
+
+:::
+
+## St. Croix
+
+::: panel-tabset
+### Salt River
+
+Testing 1
+
+### South Gate
+
+Testing 2
+
+### Great Pond
+
+Testing 2
+
+### Krause Lagoon
 
 Testing 2
 :::
-::::
-
-```{r}
-#| label: set
-#| message: false
-#| warning: false
-#| echo: fenced
-
-#loading Librarys
-library(tidyverse)
-
-my_data <- read_csv("../data/stx_fish_psu.csv")
-
-head(my_data)
-
-```
-
-```{r}
-#| label: fig-mpg
-#| fig-cap:  "Title"
-
-#loading Librarys
-library(tidyverse)
-library(ggplot2)
-
-my_data <- read_csv("../data/stx_fish_psu.csv")
-
-ggplot(my_data,
-       aes (x = YEAR, y = density))+
-  geom_point()
-
-```
-
-::: callout-tip
-As shown in @fig-mpg
-:::
-
-```{r}
-#| label: fig-mpg2
-#| fig-cap:  "Title"
-
-#loading Librarys
-library(tidyverse)
-library(ggplot2)
-library(knitr)
-
-my_data <- read_csv("../data/stx_fish_psu.csv")
-
-my_data |> 
-  group_by(YEAR) |>  
-  summarise(density = mean(density, na.rm = TRUE)) |> 
-  kable()
-```
-
-![](../visuals/GOPR0412_1681664409257.jpg){.lightbox fig-align="center" width="50%"}
-
-Comment out ctrl shift c
-
-#Formulas with LaTeX
-
-$$E=mc^2 $$\$\$E=mc\^2 \$\$
-
-$$\frac{1.5}{2.3}$$
-
-# Citations
-
-go to visual -> insert -> doi
-Can go to docs -> references.bib -> can manually enter citation if needed 
-
-[@krauss2023]
-
-
+::::::
