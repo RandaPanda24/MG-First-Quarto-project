@@ -1,0 +1,7 @@
+body {
+  background-image: url("visuals/quarto-background-image_1.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}

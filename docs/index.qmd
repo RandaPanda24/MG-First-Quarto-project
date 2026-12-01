@@ -4,7 +4,8 @@ author: "Miranda Goad"
 date: today
 format:
   html:
-    theme: quartz
+    theme: sketchy
+    css: styles.css
     toc: true
     number-sections: true 
     code-fold: show
@@ -12,58 +13,93 @@ editor: visual
 bibliography: references.bib
 ---
 
-# Header 1
-
-## Header 2
-
-### Header 3
-
-#### Header 4
-
-**BOLD**
-
-**Italicize**
-
-***Bold and Italicize***
-
-~~Strikethrough~~
-
-[website link text](https://quarto.org/docs/output-formats/html-themes.html)
-
-# Fauna Observed 
+# Fauna Observed
 
 :::::: panel-tabset
 ## St. Thomas
 
-![TMMP Locations St. Thomas](../visuals/STT_Layout.jpg "TMMP Locations St. Thomas")
+![TMMP Locations St. Thomas](visuals/STT_Layout.jpg)
 
 ::: panel-tabset
 ### Perseverance Bay
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png) 
 
-Testing 1
 
 ### Brewers Bay
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
 
-Testing 2
+![Mangrove Root Crab  *Goniopsis cruentata*](visuals/root_crab.png)
+
+![Green heron *Butorides virescens*](visuals/green_heron.png)
+
+![Mangrove Yellow Warbler  **Setophaga petechia**](visuals/mangrove_warbler.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Mangrove Tree Crab  *Aratus pisonii*](visuals/TC.png)
 
 ### Magen's Bay
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
+
+
+![Green heron *Butorides virescens*](visuals/green_heron.png)
+
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
 
 
 ### Mandahl Bay
 
-### STEER Fringe 
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
+
+![Mangrove Root Crab  *Goniopsis cruentata*](visuals/root_crab.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Mangrove Tree Crab  *Aratus pisonii*](visuals/TC.png)
 
 
-### STEER Basin 
+### STEER Fringe
+
+![Green heron *Butorides virescens*](visuals/green_heron.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Mangrove Tree Crab  *Aratus pisonii*](visuals/TC.png)
+
+### STEER Basin
+
+![Green heron *Butorides virescens*](visuals/green_heron.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Black-necked Stilt *Himantopus mexicanus*](visuals/bns.png)
 
 ### Compass Point
 
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
+
+![Green heron *Butorides virescens*](visuals/green_heron.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Mangrove Tree Crab  *Aratus pisonii*](visuals/TC.png)
+
+![Black-necked Stilt *Himantopus mexicanus*](visuals/bns.png)
+
+
 ### Vessup Bay
+
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
 
 
 :::
 
 ## St. John
+
+![TMMP Locations St. John](visuals/STJ_Layout.jpg)
 
 ::: panel-tabset
 ### Turner Bay
@@ -93,10 +129,11 @@ Testing 2
 ### Reef Bay
 
 Testing 2
-
 :::
 
 ## St. Croix
+
+![TMMP Locations St. Croix](visuals/STX_Map.jpg)
 
 ::: panel-tabset
 ### Salt River
