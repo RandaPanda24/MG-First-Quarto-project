@@ -13,7 +13,16 @@ editor: visual
 bibliography: references.bib
 ---
 
+::: {.intro-lead}
+
+Every year GRROE USVI Mangroves conduct the Territorial Mangrove Monitoring Program (TMMP) in the US Virgin Islands. Along with the long term monitoring of tree and forest health of the local mangrove ecosystems, they also document the wildlife observed in these monitoring sessions. You can use the tabs below to see the wildlife observed at different locations from 2025-2026.
+
+:::
+
+
 # Fauna Observed
+
+Select an Island
 
 :::::: panel-tabset
 ## St. Thomas
@@ -177,7 +186,7 @@ bibliography: references.bib
 
 ![Mangrove Monitoring Sites on St. Croix ](visuals/STX_Map.jpg)
 
-**Click the Site tabs below to view the animals Observed there**
+**Click the site tabs below to view the animals observed there**
 
 ::: panel-tabset
 ### Salt River
