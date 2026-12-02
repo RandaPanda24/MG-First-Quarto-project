@@ -1,13 +1,13 @@
 ---
-title: "Mangrove Wildlife in the USVI"
+title: "Mangrove Wildlife in the US Virgin Islands"
 author: "Miranda Goad"
 date: today
 format:
   html:
     theme: sketchy
     css: styles.css
-    toc: true
-    number-sections: true 
+    toc: false
+    number-sections: false 
     code-fold: show
 editor: visual
 bibliography: references.bib
@@ -18,7 +18,9 @@ bibliography: references.bib
 :::::: panel-tabset
 ## St. Thomas
 
-![TMMP Locations St. Thomas](visuals/STT_Layout.jpg)
+![Mangrove Monitoring Sites on St. Thomas](visuals/STT_Layout.jpg)
+
+**Click the site tabs below to view the animals observed there**
 
 ::: panel-tabset
 ### Perseverance Bay
@@ -99,57 +101,135 @@ bibliography: references.bib
 
 ## St. John
 
-![TMMP Locations St. John](visuals/STJ_Layout.jpg)
+![Mangrove Monitoring Sites on St. John](visuals/STJ_Layout.jpg)
+
+**Click the site tabs below to view the animals observed there**
 
 ::: panel-tabset
 ### Turner Bay
 
-Testing 1
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
+
+![Mangrove Root Crab  *Goniopsis cruentata*](visuals/root_crab.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Mangrove Tree Crab  *Aratus pisonii*](visuals/TC.png)
 
 ### Francis Bay
+![Green heron *Butorides virescens*](visuals/green_heron.png)
 
-Testing 2
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
 
 ### Mary Creek
 
-Testing 2
+![Green heron *Butorides virescens*](visuals/green_heron.png)
+
+![Little Blue Heron  *Egretta caerulea* ](visuals/LBH.png)
+
+![Grey King Bird *Tyrannus dominicensis* ](visuals/GKB.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
 
 ### Princess Bay
 
-Testing 2
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
+
+![Mangrove Root Crab  *Goniopsis cruentata*](visuals/root_crab.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Mangrove Tree Crab  *Aratus pisonii*](visuals/TC.png)
+
 
 ### Water Creek
 
-Testing 2
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Mangrove Tree Crab  *Aratus pisonii*](visuals/TC.png)
 
 ### Lameshur Bay
 
-Testing 2
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Mangrove Tree Crab  *Aratus pisonii*](visuals/TC.png)
+
 
 ### Reef Bay
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
 
-Testing 2
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Black-necked Stilt *Himantopus mexicanus*](visuals/bns.png)
+
+![Yellow Crowned Night Heron *Nyctanassa violacea*](visuals/YCNH.png)
+
 :::
 
 ## St. Croix
 
-![TMMP Locations St. Croix](visuals/STX_Map.jpg)
+![Mangrove Monitoring Sites on St. Croix ](visuals/STX_Map.jpg)
+
+**Click the Site tabs below to view the animals Observed there**
 
 ::: panel-tabset
 ### Salt River
 
-Testing 1
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Mangrove Tree Crab  *Aratus pisonii*](visuals/TC.png)
+
+![Mangrove Yellow Warbler  **Setophaga petechia**](visuals/mangrove_warbler.png)
+
+![Yellow Crowned Night Heron *Nyctanassa violacea*](visuals/YCNH.png)
 
 ### South Gate
 
-Testing 2
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
+
+![Green heron *Butorides virescens*](visuals/green_heron.png)
+
+![Little Blue Heron  *Egretta caerulea* ](visuals/LBH.png)
 
 ### Great Pond
 
-Testing 2
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Mangrove Tree Crab  *Aratus pisonii*](visuals/TC.png)
+
+![Mangrove Yellow Warbler  **Setophaga petechia**](visuals/mangrove_warbler.png)
+
+![Grey King Bird *Tyrannus dominicensis* ](visuals/GKB.png)
+
+![Black-necked Stilt *Himantopus mexicanus*](visuals/bns.png)
 
 ### Krause Lagoon
 
-Testing 2
+![Blue Land Crab  *Cardisoma guanhumi* ](visuals/land_crab.png)
+
+![Mangrove Root Crab  *Goniopsis cruentata*](visuals/root_crab.png)
+
+![Mudflat Fiddler *Minuca rapax* ](visuals/FC.png)
+
+![Mangrove Tree Crab  *Aratus pisonii*](visuals/TC.png)
+
 :::
 ::::::
+
+
+Original Artwork completed by Miranda Goad <br>\n
+Art Medium: Watercolor<br>\n
+Photographs are functioning as place holders until artwork is completed
